@@ -1,0 +1,6 @@
+{
+  "name": "Club Expense Tracker",
+  "description": "Sistem Penjejak Bajet & Perbelanjaan Kelab — manage student club income, expenses, and current balance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
